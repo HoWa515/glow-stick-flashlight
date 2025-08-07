@@ -1,0 +1,27 @@
+.container {
+  background-color: #000;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10rem;
+}
+
+.bar {
+  background-color: #fff;
+  height: 80vh;
+  width: 10%;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.options button {
+  background-color: #777;
+  color: antiquewhite;
+  padding: 0.6rem;
+  font-size: 1.4rem;
+}
